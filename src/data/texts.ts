@@ -118,3 +118,26 @@ export const contact = {
     licenseHref: 'https://creativecommons.org/licenses/by/4.0/',
   },
 }
+
+/** Formulario para sumarse al club. Las categorías tienen que coincidir con las del workflow de n8n. */
+export const joinSection = {
+  eyebrow: 'Sumate',
+  title: 'Jugá en el Paisa',
+  intro: 'Dejanos tus datos y te escribimos por WhatsApp.',
+  categories: ['Femenino F7', 'Masculino F7', 'Masculino F11'],
+  labels: {
+    nombre: 'Nombre y apellido',
+    edad: 'Edad',
+    whatsapp: 'WhatsApp',
+    email: 'Email (opcional)',
+    categorias: 'Categorías en las que querés jugar',
+    posicion: 'Posición',
+    experiencia: 'Experiencia (opcional)',
+  },
+  positions: ['Arquero/a', 'Defensor/a', 'Mediocampista', 'Delantero/a', 'Donde haga falta'],
+  submit: 'Quiero jugar',
+  sending: 'Enviando…',
+  ok: '¡Listo! Recibimos tus datos. Te escribimos pronto.',
+  error: 'No pudimos enviar el formulario. Probá de nuevo en un rato.',
+  needCategory: 'Elegí al menos una categoría.',
+}

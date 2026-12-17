@@ -6,6 +6,7 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: './',
   // public/assets/ ya guarda las imágenes; el bundle va aparte.
-  build: { assetsDir: 'static' },
+  // Dos páginas: la landing y /sumate.html (formulario para jugadores, sin la landing).
+  build: { assetsDir: 'static', rollupOptions: { input: ['index.html', 'sumate.html'] } },
   plugins: [react(), tailwindcss()],
 })
