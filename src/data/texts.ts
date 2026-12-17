@@ -132,8 +132,11 @@ export const joinSection = {
     email: 'Email (opcional)',
     categorias: 'Categorías en las que querés jugar',
     posicion: 'Posición',
+    entrenaSemana: '¿Podés entrenar durante la semana?',
     experiencia: 'Experiencia (opcional)',
   },
+  // Tienen que coincidir con las del workflow de n8n.
+  yesNo: ['SI', 'NO'],
   positions: ['Arquero/a', 'Defensor/a', 'Mediocampista', 'Delantero/a', 'Donde haga falta'],
   submit: 'Quiero jugar',
   sending: 'Enviando…',

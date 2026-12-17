@@ -95,6 +95,17 @@ export function JoinForm() {
               ))}
             </select>
           </label>
+          <label>
+            {t.labels.entrenaSemana}
+            <select name="entrenaSemana" required className={field} defaultValue="">
+              <option value="" disabled>
+                —
+              </option>
+              {t.yesNo.map((o) => (
+                <option key={o}>{o}</option>
+              ))}
+            </select>
+          </label>
           <label className="sm:col-span-2">
             {t.labels.experiencia}
             <textarea name="experiencia" rows={3} maxLength={500} className={field} />
