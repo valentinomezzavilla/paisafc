@@ -16,7 +16,9 @@ export function JoinForm() {
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    const f = new FormData(e.currentTarget)
+    // Guardar el form acá: después del await, React ya dejó e.currentTarget en null.
+    const form = e.currentTarget
+    const f = new FormData(form)
     const categorias = f.getAll('categorias')
     if (categorias.length === 0) return setStatus('needCategory')
 
@@ -28,7 +30,7 @@ export function JoinForm() {
         body: JSON.stringify({ ...Object.fromEntries(f), categorias }),
       })
       if (!res.ok) throw new Error(String(res.status))
-      e.currentTarget.reset()
+      form.reset()
       setStatus('ok')
     } catch {
       setStatus('error')
