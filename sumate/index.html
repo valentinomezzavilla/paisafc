@@ -2,13 +2,15 @@
 <html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
+    <!-- La página vive en /sumate/: sin esto, las rutas relativas del sitio (assets/, static/) buscarían dentro de /sumate/. -->
+    <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sumate a Paisa FC</title>
     <meta name="description" content="Anotate para jugar en Paisa FC: Femenino F7, Masculino F7 y Masculino F11." />
     <meta name="theme-color" content="#0a2111" />
-    <link rel="icon" href="./assets/favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" href="./assets/favicon-32.png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   </head>
   <body>
     <div id="root"></div>
